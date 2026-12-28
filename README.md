@@ -1,26 +1,18 @@
-# portfolio_romulosemiao
-**Projeto ainda em atualização**<br/>
-Portfolio feito em React utilizando a versão "17.0.2", Sass "1.49.9" e a biblioteca React Reveal para animações na versão "1.2.2".
+# Portfólio — Rômulo Semião
 
-## Pré-codificação
+Vite + React + TypeScript.
 
-Foi criado um projeto no Figma utilizando os conteitos de container e UI/UX.<br/>
-Link: <a href="https://www.figma.com/file/PxjCXj4Dq0F8G5yW0pTizX/Landing-Page?node-id=0%3A1" target="_blank">Projeto no Figma</a>
+```bash
+npm install
+npm run dev          # desenvolvimento
+npm run build        # produção em dist/ (funciona no GitHub Pages)
+npm run build:single # um único index.html
+npm run deploy       # publica o dist/ no GitHub Pages (branch gh-pages)
+```
 
-## Sobre o Código
-Projeto feito em ReactJS usando os conteitos de  módulos, clean code e organização de arquivos.<br/>
-Para a estilização foi utilizado Sass e a biblioteca React Reveal.
+- Textos (EN/PT), percurso e destaques: `src/content.ts`
+- Cores e animações: `src/styles.css`
+- Imagens: `src/assets/`
 
-### O Projeto
-
-**Layout para Macbook**
-<br/>
-<img src="./print/print.jpg" width="100%">
-
-**Layout para Ipad**
-<br/>
-<img src="./print/print_ipad.jpg" width="75%">
-
-**Layout para Iphone**
- <br/>
-<img src="./print/print_iphone.jpg" width="50%">
+Antes de publicar: confirmar que os nomes de clientes podem ser citados e trocar o logo do ISEP
+pelo arquivo oficial do kit "Marca ISEP".
